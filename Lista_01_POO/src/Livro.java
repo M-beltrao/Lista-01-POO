@@ -1,9 +1,9 @@
 public class Livro {
-    private String titulo;
-    private int anoPublicacao;
-    private Autor autor;
+    public String titulo;
+    public int anoPublicacao;
+    public Autor autor;
 
-    public Livro(String titulo, int anoPublicacao, Autor autor){
+    Livro(String titulo, int anoPublicacao, Autor autor){
         this.titulo = titulo;
         this.anoPublicacao = anoPublicacao;
         this.autor = autor;
